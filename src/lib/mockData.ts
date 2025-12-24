@@ -1,0 +1,50 @@
+import { WithdrawalAPI } from "@/types/withdrawal";
+
+export const mockWithdrawals: WithdrawalAPI[] = [ 
+  {
+    id: "wd_001",
+    userName: "Somchai",
+    accountNumber: "123-456-7890",
+    bank: "Bangkok Bank",
+    currency: "THB",
+    amount: 2500,
+    status: "pending",
+    createdAt: "2025-11-26T09:10:00Z",
+    history: [{ status: "pending", at: "2025-11-26T09:10:00Z" }],
+    attachments: [],
+    note: "เบิกค่าอะไหล่",
+  },
+  {
+    id: "wd_002",
+    userName: "Wirat",
+    accountNumber: "987-654-3210",
+    bank: "Kasikorn Bank",
+    currency: "THB",
+    amount: 1200,
+    status: "processing",
+    createdAt: "2025-11-25T13:30:00Z",
+    history: [
+      { status: "pending", at: "2025-11-25T13:30:00Z" },
+      { status: "processing", at: "2025-11-25T14:00:00Z" },
+    ],
+    attachments: [{ id: "a1", type: "image", name: "slip.jpg", url: "" }],
+    note: "",
+  },
+  {
+    id: "wd_003",
+    userName: "Naphat",
+    accountNumber: "555-333-1111",
+    bank: "Siam Commercial Bank",
+    currency: "THB",
+    amount: 5000,
+    status: "completed",
+    createdAt: "2025-11-20T08:00:00Z",
+    history: [
+      { status: "pending", at: "2025-11-20T08:00:00Z" },
+      { status: "processing", at: "2025-11-20T09:00:00Z" },
+      { status: "completed", at: "2025-11-20T11:00:00Z" },
+    ],
+    attachments: [],
+    note: "คืนเงินลูกค้า",
+  },
+];
